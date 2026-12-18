@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/msleader/newsimsbot-releases/releases/download/1.2.2/NewSimsBot.zip",
-  "sha256": "1E27E550E57BF0638E3ED6C58FE86DA418FB8891970392DFA17D3DE61CDC5218",
-  "notes": "تحديث الأيقونة وتحسينات الأداء والواجهة."
+    "version":  "1.2.3",
+    "url":  "https://github.com/msleader/newsimsbot-releases/releases/download/v1.2.3/NewSimsBot.zip",
+    "sha256":  "fe85dd2524f84e669f700faaf8570fb08289cff7d65941f582ceddb074c417ea",
+    "notes":  "إصلاح أيقونة شريط المهام"
 }
