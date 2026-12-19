@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "url": "https://github.com/msleader/newsimsbot-releases/releases/download/v1.3.1/NewSimsBot.zip",
-  "sha256": "1d47036857b9e0843491005b6a09b76444288daf2968cc034ce29f3c6141029f",
-  "notes": "Faster startup work, background workbook reads, error log, cleanup"
+  "version": "1.3.2",
+  "url": "https://github.com/msleader/newsimsbot-releases/releases/download/v1.3.2/NewSimsBot.zip",
+  "sha256": "32211b9aa26a157e85f1a70a261b7da62c20e108b52b8fd9c29d109d20728c61",
+  "notes": "Code split into smaller modules, no behavior changes"
 }
