@@ -1,6 +1,6 @@
 {
-  "version": "1.2.7",
-  "url": "https://github.com/msleader/newsimsbot-releases/releases/download/v1.2.7/NewSimsBot.zip",
-  "sha256": "49c0802af32406b212d30af64103bb332205f1fd57aea6490a3e5e4ae54e5d42",
-  "notes": "Student export steps back to the last study day, clear non-study-day messages, off-workday date confirmation, absence reasons refresh fixes, Excel reason-means-absent warning"
+    "version":  "1.3.0",
+    "url":  "https://github.com/msleader/newsimsbot-releases/releases/download/v1.3.0/NewSimsBot.zip",
+    "sha256":  "e2b80b438a9cc386895ef4574df90f070f89406aa0d3e7e292eebc7bdf7b87f9",
+    "notes":  "One-folder build: faster startup, lazy imports, safer updater"
 }
