@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.3",
-    "url":  "https://github.com/msleader/newsimsbot-releases/releases/download/v1.2.3/NewSimsBot.zip",
-    "sha256":  "fe85dd2524f84e669f700faaf8570fb08289cff7d65941f582ceddb074c417ea",
-    "notes":  "إصلاح أيقونة شريط المهام"
+  "version": "1.2.6",
+  "url": "https://github.com/msleader/newsimsbot-releases/releases/download/v1.2.6/NewSimsBot.zip",
+  "sha256": "7f875c2ff0984ae7cc5ab0f086c14928d9758f0ee74ffc336299499300cb92bb",
+  "notes": "Absence reasons downloaded once from SIMS and saved, refresh buttons, Excel rules (time checks, locked columns, absent shading, filters, duplicates, print setup), 8-hour daily limit, staff period fixes, new footer"
 }
