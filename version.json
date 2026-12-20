@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.3",
-    "url":  "https://github.com/msleader/newsimsbot-releases/releases/download/v1.3.3/NewSimsBot.zip",
-    "sha256":  "622efd26ebc2b12528a83b49ce3c0202987bb3e419e2a2fe28c3d6fb95c3edf0",
-    "notes":  "تحسين تصميم صفحة الترحيب ونافذة تخصيص المدرسة، وتأكيد قبل حذف الملف، وتحديد نوع العقد تلقائياً حسب الدوام"
+    "version":  "1.3.4",
+    "url":  "https://github.com/msleader/newsimsbot-releases/releases/download/v1.3.4/NewSimsBot.zip",
+    "sha256":  "d1b3ee6a086d0946c8c020a0c39b978c47cd015ebcc11c0acd7bc0be2c934dcf",
+    "notes":  "إصلاح ضبط التاريخ وحفظ حضور الأساتذة، سبب الغياب الافتراضي، نافذة تأكيد قبل كل تعبئة، وإصلاح زر استئناف التشغيل"
 }
